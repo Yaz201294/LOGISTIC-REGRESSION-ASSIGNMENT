@@ -1,0 +1,13 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/local/
+renv/staging/
+reports/*_files/
+reports/.quarto/
+.quarto/
+rsconnect/
+*.log
+.DS_Store
